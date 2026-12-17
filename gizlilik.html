@@ -33,7 +33,7 @@ footer a{text-decoration:none}
 <div class="sarmal">
 
 <h1>Gizlilik Politikası</h1>
-<p class="tarih">USUL365 — son güncelleme: 12 Ekim 2026</p>
+<p class="tarih">USUL365 — son güncelleme: 17 Aralık 2026 · <a href="#english">English</a></p>
 
 <p>Bu politika, USUL365 markası altında yayımlanan tüm Windows uygulamaları ve
 usul365.com için geçerlidir.</p>
@@ -41,7 +41,7 @@ usul365.com için geçerlidir.</p>
 <div class="kutu">
   <strong>Kapsanan ürünler</strong>
   <ul>
-    <li>USUL365 Sürücü ve Donanım (USUL365 Guard) — sürücü, donanım ve program güncellemeleri aracı</li>
+    <li>Guard Driver &amp; Hardware (önceki adı USUL365 Sürücü ve Donanım / USUL365 Guard) — sürücü, donanım, güvenlik durumu ve program güncellemeleri aracı</li>
     <li>USUL365 HesapPro — bilimsel ve finansal hesap makinesi</li>
     <li>USUL365 Namaz Vakti — namaz vakitleri ve hicrî takvim</li>
     <li>USUL365 Blok Düşür — oyun</li>
@@ -64,21 +64,31 @@ taraflara gönderilmez; uygulamayı kaldırdığınızda silinebilirler.</p>
 değerinin kullanılmasıyla doğrudan cihazınızda hesaplanır. Uygulama Windows'un konum
 servisine erişmez; konum bilginiz hiçbir sunucuya iletilmez ve kimseyle paylaşılmaz.</p>
 
-<h2>USUL365 Guard ve dosya erişimi</h2>
-<p>Guard, açıkça izin verdiğiniz klasörlerin sağlık durumunu incelemek için dosya sistemine
-erişir (runFullTrust yeteneği). Tarama, tanılama ve raporlama işlemlerinin tamamı cihazınızda
-yapılır; elde edilen hiçbir bilgi cihaz dışına çıkmaz.</p>
+<h2>Guard Driver &amp; Hardware: cihazda okunan bilgiler</h2>
+<p>Guard; bilgisayarınızın parçalarını, sürücülerini, kurulu programlarını, güvenlik ayarlarını
+(virüs koruması, güvenlik duvarı, Uzak Masaüstü, Kullanıcı Hesabı Denetimi, kamera / mikrofon / konum
+izinleri) ve Windows güvenilirlik kayıtlarını cihazınızda okur; bu ayarları değiştirmez. Dosya Taraması
+ve Temizlik Önerileri yalnız sizin seçtiğiniz klasörlerde çalışır (runFullTrust yeteneği). Tarama,
+tanılama ve raporlama işlemlerinin tamamı cihazınızda yapılır; elde edilen hiçbir bilgi bize gönderilmez.</p>
 <p>Program Güncellemeleri bölümü, siz açtığınızda Windows Paket Yöneticisi (winget) aracılığıyla winget
 topluluk kaynağından bekleyen güncellemelerin listesini okur; onayladığınız bir yükseltmede kurulum dosyasını
 winget, programın yayıncısının adresinden indirir. Guard bu sırada size ait bir bilgiyi bize ya da üçüncü
 taraflara göndermez; winget, Microsoft'un aracıdır ve kendi gizlilik koşullarına tabidir.</p>
+<p>Sürücü Güncellemeleri bölümü, aygıtlarınız için sunulan sürücülerin listesini Windows'un kendi hizmeti
+Windows Update'e sorar; Guard sürücü indirmez ve kurmaz. Bu sorgu Microsoft'un hizmetidir ve onun
+gizlilik koşullarına tabidir.</p>
+<p>Radar bölümü yalnız siz düğmeye bastığınızda, uygulamayla gelen listedeki haber kaynaklarının
+(Microsoft, donanım üreticileri ve teknoloji siteleri) RSS akışlarını okur. Bu istekte bilgisayarınıza ait
+bir bilgi gönderilmez; her web isteğinde olduğu gibi kaynak site IP adresinizi ve genel bir tarayıcı
+kimliğini görür. Okunan haberler yalnız cihazınızda saklanır.</p>
 
 <h2>İnternet bağlantısı</h2>
 <p>Uygulamalar temel işlevleri için internet gerektirmez. USUL365 Namaz Vakti yalnızca takvim
 verisini yenilemek amacıyla usul365.com adresinden dijital imzalı bir veri dosyası indirir.
 Bu istek sırasında size ait hiçbir bilgi gönderilmez; dosya indirilir ve imzası doğrulanır.</p>
-<p>USUL365 Sürücü ve Donanım'ın Program Güncellemeleri bölümü, güncelleme listesini okumak ve onayladığınız
-yükseltmeyi indirmek için internete bağlanır; ayrıntısı yukarıdaki Guard bölümündedir.</p>
+<p>Guard Driver &amp; Hardware internete yalnız üç bölümde bağlanır: Program Güncellemeleri (winget),
+Sürücü Güncellemeleri (Windows Update) ve Radar (siz düğmeye bastığınızda); ayrıntısı yukarıdaki Guard
+bölümündedir. Diğer bölümler internet kullanmaz.</p>
 
 <h2>Web sitesi</h2>
 <p>usul365.com'da yalnızca toplam ziyaret ve bağlantı tıklama sayısı tutulur. Bu sayaçlar
@@ -102,6 +112,34 @@ erişimimiz yoktur ve bu bilgiler bize aktarılmaz.</p>
 <h2>İletişim</h2>
 <p>Sorularınız için: <a href="mailto:destek@usul365.com">destek@usul365.com</a><br>
 Web: <a href="https://usul365.com">usul365.com</a></p>
+
+<h2 id="english">Privacy Policy (English)</h2>
+<p>This policy covers all Windows apps published under the USUL365 brand (Guard Driver &amp; Hardware,
+formerly USUL365 Driver &amp; Hardware / USUL365 Guard; USUL365 HesapPro; USUL365 Namaz Vakti;
+USUL365 Blok Düşür) and usul365.com. If the Turkish and English texts differ, the Turkish text applies.</p>
+<p><strong>No personal data.</strong> Our apps do not collect, store or transmit personal data. They
+contain no usage analytics, tracking, profiling, ads or advertising IDs. No data is shared with or sold to
+third parties. Your settings stay on your own device.</p>
+<p><strong>Guard Driver &amp; Hardware.</strong> Guard reads your PC's components, drivers, installed
+programs, security settings (virus protection, firewall, Remote Desktop, User Account Control, camera /
+microphone / location permissions) and Windows reliability records on your device; it does not change
+these settings. File Scan and Cleanup Suggestions work only in the folders you choose (runFullTrust
+capability). All scanning, diagnosis and reporting happen on your device; nothing is sent to us.</p>
+<p><strong>Internet.</strong> Guard goes online in only three sections. Software Updates reads the list of
+pending updates through Windows Package Manager (winget) and, for an upgrade you approve, winget downloads
+the installer from the program's publisher. Driver Updates asks Windows Update, Windows' own service, for
+the drivers offered for your devices; Guard does not download or install drivers. Radar reads the RSS
+feeds of the news sources listed in the app (Microsoft, hardware makers and technology sites) only when you
+press the button; no information about your PC is sent, and as with any web request the source site sees
+your IP address and a generic browser identifier. The news stays on your device. winget and Windows Update
+are Microsoft services subject to Microsoft's privacy terms. USUL365 Namaz Vakti downloads only a
+digitally signed calendar data file from usul365.com.</p>
+<p><strong>Website.</strong> usul365.com keeps only total visit and link-click counts through a third-party
+counter that stores nothing that identifies you. No ads or advertising cookies.</p>
+<p><strong>Children and purchases.</strong> Our products are suitable for all ages and collect no personal
+information from anyone, including children. Payments are handled entirely by the Microsoft Store; we have
+no access to your payment information.</p>
+<p><strong>Contact.</strong> <a href="mailto:destek@usul365.com">destek@usul365.com</a></p>
 
 <footer><a href="/">&#8592; usul365.com</a></footer>
 </div>
