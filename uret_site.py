@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """USUL365 site ureticisi. Sayfalar ELLE YAZILMAZ.
 Kaynak: icerik/urunler.json + her urunun 07_surum_gecmisi/CHANGELOG.md + VERSION.txt
-Kullanim kilavuzu (Guard): urunun ui/help_dialog.py (YARDIM_BOLUMLERI) + veri/metin.db - uygulamanin F1 yardimiyla tek kaynak
+Kullanim kilavuzu (Guard): 2.0 Yardim sayfasi - src/Guard/YardimSayfasi.xaml.cs (Bolumler) + Strings/tr-TR/Resources.resw; uygulamanin F1 yardimiyla tek kaynak (hukum_1712zs)
 Calistirma: python uret_site.py"""
 import ast, json, html, re, sqlite3
 from datetime import datetime
@@ -93,9 +93,9 @@ yaz("index.html", BAS % (e(M["ad"])+" — "+e(M["baslik"]), e(M["girisMetni"][:1
           "".join(kart(u, True) for u in oyunT))) + SON)
 
 # --- KULLANIM KILAVUZU (12.10 site bakimi 2; gorev #314 #319, hukum Yusuf 12.10 14:10 H16 a) ---
-# Kilavuz ELLE YAZILMAZ: bolum listesi urunun Yardim (F1) penceresinden (ui/help_dialog.py YARDIM_BOLUMLERI + YER_TUTUCU,
-# ast ile okunur - kod kosturulmaz), metinler urunun veri/metin.db'sinden (TR). Eksik anahtar sessiz dusmez: uretim durur.
-# Urun sayfasindaki 'Kullanim kilavuzu' dugmesi bu dosyaya bakar - URUN SAYFALARI'ndan once uretilir.
+# Kilavuz ELLE YAZILMAZ: bolum listesi urunun 2.0 Yardim (F1) sayfasindan (src/Guard/YardimSayfasi.xaml.cs Bolumler, regex ile
+# okunur - kod kosturulmaz), metinler urunun Strings/tr-TR/Resources.resw'sinden (hukum_1712zs; 1.0 ui/help_dialog.py + metin.db yerine).
+# Eksik anahtar sessiz dusmez: uretim durur. Urun sayfasindaki 'Kullanim kilavuzu' dugmesi bu dosyaya bakar - URUN SAYFALARI'ndan once uretilir.
 KILAVUZ = {"guard": MS/"01_USUL365_Guard"}
 KLSTIL = ('<style>.klv{max-width:880px;margin:0 auto;padding:0 20px 8px}.klv .hero{padding:46px 0 30px}'
  '.kkonu{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:14px 20px 12px;'
@@ -112,37 +112,45 @@ KLSTIL = ('<style>.klv{max-width:880px;margin:0 auto;padding:0 20px 8px}.klv .he
  '@media(max-width:820px){.kkonu{columns:1}}</style>')
 
 def yardim_listesi(kok):
-    d = {}
-    for n in ast.parse((kok/"ui"/"help_dialog.py").read_text(encoding="utf-8")).body:
-        if isinstance(n, ast.Assign) and len(n.targets) == 1 and getattr(n.targets[0], "id", "") in ("YARDIM_BOLUMLERI", "YER_TUTUCU"):
-            d[n.targets[0].id] = ast.literal_eval(n.value)
-    return d["YARDIM_BOLUMLERI"], d["YER_TUTUCU"]
+    # 2.0 Yardim sayfasinin bolum listesi (C#; regex ile okunur, kod kosturulmaz). Grup satiri ('__grup__', [grup anahtari]).
+    cs = (kok/"src"/"Guard"/"YardimSayfasi.xaml.cs").read_text(encoding="utf-8-sig")
+    blok = cs.split("Bolumler =", 1)[1].split("];", 1)[0]
+    bol = [("__grup__" if b == "Grup" else b.strip('"'), re.findall(r'"([^"]+)"', g))
+           for b, g in re.findall(r'\((Grup|"[^"]+"), \[([^\]]*)\]\)', blok)]
+    if not bol: raise SystemExit("KILAVUZ: YardimSayfasi.xaml.cs Bolumler okunamadi")
+    return bol
 
 def yardim_metni(kok):
-    k = sqlite3.connect("file:%s?mode=ro" % (kok/"veri"/"metin.db"), uri=True)
-    try:
-        return dict(k.execute("SELECT anahtar, deger FROM metin WHERE dil='TR'"))
-    finally:
-        k.close()
+    # resw tr-TR: 'Sayfa.Content' adlari uygulamadaki gibi 'Sayfa/Content' anahtariyla.
+    import xml.etree.ElementTree as ET
+    T = {}
+    for d in ET.parse(kok/"src"/"Guard"/"Strings"/"tr-TR"/"Resources.resw").getroot().iter("data"):
+        v = d.find("value")
+        T[d.get("name").replace(".", "/")] = (v.text or "") if v is not None else ""
+    return T
+
+# Yer tutuculu govde: YardimSayfasi.Metin ile ayni (yrd_guncelleme; surum paket surumu)
+KYER = {"yrd_guncelleme": {"menu": "SayfaGuncellemeler/Content", "dugme": "pgu_store", "denetle": "pgu_denetle",
+                           "kendim": "pgu_kendim", "yukselt": "pgu_yukselt", "geri": "pgu_geri_kopyala"}}
 
 def kilavuz(u, kok):
     v = surum(u["slug"], u.get("surum"))
-    bol, yer = yardim_listesi(kok)
-    T = yardim_metni(kok)
+    bol, T = yardim_listesi(kok), yardim_metni(kok)
     konu, gov = [], []
     for b, g in bol:
         if b == "__grup__":
-            konu.append("<b>%s</b>" % e(T[g])); gov.append('<div class="kgrup">%s</div>' % e(T[g])); continue
-        m = T[g].format(surum=v, **{a: T[x] for a, x in yer[g].items()}) if g in yer else T[g]
-        konu.append('<a href="#%s">%s</a>' % (g[4:], e(T[b])))
-        gov.append('<section class="kb" id="%s"><h2>%s</h2><p>%s</p></section>' % (g[4:], e(T[b]), e(m)))
+            konu.append("<b>%s</b>" % e(T[g[0]])); gov.append('<div class="kgrup">%s</div>' % e(T[g[0]])); continue
+        ps = [T[x].format(surum=v, **{a: T[y] for a, y in KYER[x].items()}) if x in KYER else T[x] for x in g]
+        bid = re.sub(r"^(sayfa|yrd_|baslik_)", "", b.split("/")[0].lower())
+        konu.append('<a href="#%s">%s</a>' % (bid, e(T[b])))
+        gov.append('<section class="kb" id="%s"><h2>%s</h2>%s</section>' % (bid, e(T[b]), "".join("<p>%s</p>" % e(p) for p in ps)))
     ozet = "%s kullanım kılavuzu: bölümler menüdeki sırasıyla, uygulamanın yardım metinlerinden." % u["ad"]
     yaz("uygulamalar/%s/yardim.html" % u["slug"], BAS % ("Kullanım kılavuzu — " + e(u["ad"]), e(ozet[:150])) + KLSTIL +
       '<div class="en"><div class="klv"><section class="hero"><div class="kucuk">%s &middot; v%s</div>'
       '<h1>Kullanım kılavuzu</h1><p>Bölümler uygulamanın menüsüyle aynı sıradadır. Uygulamada yardım, menüdeki %s ile '
       'açılır.</p><div class="dbtnler"><a class="dbtn ikinci" href="%s">&#8592; Ürün sayfası</a></div></section>'
       '<nav class="kkonu">%s</nav>%s<div class="uretim">Uygulamanın yardım metinlerinden üretildi &middot; Son üretim: %s</div>'
-      '</div></div>' % (e(u["ad"]), e(v), e(T["yardim"]), u["sayfa"], "".join(konu), "".join(gov), Z) + SON)
+      '</div></div>' % (e(u["ad"]), e(v), e(T["SayfaYardim/Content"]), u["sayfa"], "".join(konu), "".join(gov), Z) + SON)
 
 for u in U:
     if u["slug"] in KILAVUZ: kilavuz(u, KILAVUZ[u["slug"]])

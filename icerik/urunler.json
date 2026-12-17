@@ -24,50 +24,62 @@
   "urunler": [
     {
       "slug": "guard",
-      "ad": "USUL365 Sürücü ve Donanım",
+      "ad": "Guard Driver & Hardware",
       "etiket": "TANILAMA VE BAKIM",
       "ikon": "guard.png",
       "storeId": "9pf0xqkv3dft",
       "fiyat": "509 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/guard/",
-      "kisa": "Bilgisayarınızın parçalarını, ekran kartı ve ağ kartı sürücülerinin sürüm ve tarihini, yazıcı ve aygıt durumunu gösterir; Windows Update'i ve anakart üreticisinin destek sayfasını tek tıkla açar. Kurulu programların bekleyen güncellemelerini listeler, onayınızla yükseltir. Disk ve klasör sağlığı, kopya dosyalar. 30 gün ücretsiz denenebilir.",
+      "kisa": "Bilgisayarınızın parçalarını, sürücülerini, güvenlik ayarlarını ve son değişiklikleri Windows düzeninde tek uygulamada gösterir. Windows Update'in sunduğu sürücüleri listeler, kurulu programlarınızın bekleyen güncellemelerini bulur ve yalnız sizin onayınızla yükseltir. Dosyalar asla silinmez. Reklam yok, abonelik yok.",
       "ozellikler": [
         {
-          "b": "Bilgisayar bilgileri",
-          "a": "İşlemci, ekran kartı, bellek, depolama, ağ kartı, BIOS ve Windows tek ekranda; ekran kartı ve ağ kartı sürücülerinin sürümü ve tarihi görünür. Windows Update ve anakart üreticisinin destek sayfası tek tıkla açılır; Guard sürücü kurmaz."
+          "b": "Windows düzeninde ana sayfa",
+          "a": "Parçalar, sağlık, son değişiklik, bekleyen güncellemeler"
         },
         {
-          "b": "Sistem raporu",
-          "a": "Yazıcılar (hazır, çevrimdışı ya da sürücüsü kurulu ama bağlı değil), ses aygıtları, şu an bağlı olmayan aygıtlar ve disklerin sağlık durumu tek raporda; Kopyala ile destek isterken paylaşabilirsiniz."
+          "b": "Sistem bilgisi",
+          "a": "İşlemci, RAM, disk, ekran ve ağ kartı, BIOS / anakart"
+        },
+        {
+          "b": "Sürücü sürümleri",
+          "a": "Ekran kartı ve ağ kartı sürücülerinin sürümü ve tarihi"
+        },
+        {
+          "b": "Sürücü güncellemeleri",
+          "a": "Windows Update'in aygıtlarınız için sunduğu sürücüler, salt okunur"
+        },
+        {
+          "b": "Güvenlik durumu",
+          "a": "Virüs koruması, güvenlik duvarı, Uzak Masaüstü, UAC, gizlilik izinleri"
+        },
+        {
+          "b": "Ne oldu?",
+          "a": "Windows güvenilirlik kayıtlarından kurulum, kaldırma ve çökmeler"
+        },
+        {
+          "b": "Sabah kontrolü",
+          "a": "Son kontrolden bu yana neyin değiştiği"
         },
         {
           "b": "Program güncellemeleri",
-          "a": "Kurulu programların bekleyen güncellemeleri winget (Windows Paket Yöneticisi) üzerinden listelenir; her biri için neden, kazanç, risk ve geri dönüş yolu yazılır. Yalnız sizin seçip onayladığınız program yükseltilir. winget, Microsoft'un Uygulama Yükleyicisi ile gelir."
-        },
-        {
-          "b": "Dosya taraması",
-          "a": "Seçtiğiniz klasördeki büyük dosyalar bulunur ve klasörün sağlık puanı çıkarılır; sistem klasörleri ve korunan dosyalar hiçbir zaman önerilmez."
-        },
-        {
-          "b": "Klasör kırılımı",
-          "a": "Son taramanın alt klasörleri, alt klasörler dahil boyutları ve en büyük dosyalarıyla ağaç halinde görünür; yer kaplayan klasörler hemen fark edilir."
-        },
-        {
-          "b": "Kopya dosyalar",
-          "a": "Aynı çekirdek adı taşıyan kopya ve yedek dosya kümeleri bulunur. Bir kümedeki dosyaların hepsi kopya olmayabilir; taşımadan önce kümeyi inceleyebilirsiniz."
+          "a": "winget'ten program güncellemeleri, yalnız onayınızla yükseltme"
         },
         {
           "b": "Temizlik önerileri",
-          "a": "Hiçbir dosya siz onaylamadan taşınmaz. Her işlem kayıt altına alınır ve geri alınabilir."
+          "a": "Onayınız olmadan hiçbir şey taşınmaz, geri alınabilir"
         },
         {
-          "b": "Korunan dosya listesi",
-          "a": "Sistem klasörleri, uygulama verileri, Outlook posta arşivleri, sanal diskler ve tarayıcı verileri asla dokunulmaz listesindedir; bunlar hiçbir zaman önerilmez ve taşınmaz."
+          "b": "Dosya ve klasör",
+          "a": "Dosya taraması, klasör kırılımı, kopya dosyalar ve değişim geçmişi"
         },
         {
-          "b": "Değişim geçmişi",
-          "a": "Her taramanın dosya sayısı, boyutu ve sağlık puanı, aynı klasörün bir önceki taramasına göre değişimiyle listelenir; klasörlerinizin zaman içinde nasıl değiştiğini görürsünüz."
+          "b": "İki dil",
+          "a": "Türkçe ve İngilizce arayüz"
+        },
+        {
+          "b": "Reklamsız",
+          "a": "Reklam yok, abonelik yok"
         }
       ],
       "gorseller": [
