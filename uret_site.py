@@ -2,6 +2,7 @@
 """USUL365 site ureticisi. Sayfalar ELLE YAZILMAZ.
 Kaynak: icerik/urunler.json + her urunun 07_surum_gecmisi/CHANGELOG.md + VERSION.txt
 Kullanim kilavuzu (Guard): 2.0 Yardim sayfasi - src/Guard/YardimSayfasi.xaml.cs (Bolumler) + Strings/tr-TR/Resources.resw; uygulamanin F1 yardimiyla tek kaynak (hukum_1712zs)
+Kullanim kilavuzu (Namaz Vakti): 2.0 Yardim sayfasi - veri/yardim.json bolumler + src/NamazVakti/Strings/tr-TR/Resources.resw (Kaynakca, Hesaplama notlari, Surum) + veri/icerik.db ilmihal kaynaklari + veri/konum.db ilce sayisi; YardimSayfasi.xaml.cs Kur() sirasiyla (hukum_1812b)
 Calistirma: python uret_site.py"""
 import ast, json, html, re, sqlite3
 from datetime import datetime
@@ -120,11 +121,11 @@ def yardim_listesi(kok):
     if not bol: raise SystemExit("KILAVUZ: YardimSayfasi.xaml.cs Bolumler okunamadi")
     return bol
 
-def yardim_metni(kok):
+def yardim_metni(kok, proje="Guard"):
     # resw tr-TR: 'Sayfa.Content' adlari uygulamadaki gibi 'Sayfa/Content' anahtariyla.
     import xml.etree.ElementTree as ET
     T = {}
-    for d in ET.parse(kok/"src"/"Guard"/"Strings"/"tr-TR"/"Resources.resw").getroot().iter("data"):
+    for d in ET.parse(kok/"src"/proje/"Strings"/"tr-TR"/"Resources.resw").getroot().iter("data"):
         v = d.find("value")
         T[d.get("name").replace(".", "/")] = (v.text or "") if v is not None else ""
     return T
@@ -155,11 +156,66 @@ def kilavuz(u, kok):
 for u in U:
     if u["slug"] in KILAVUZ: kilavuz(u, KILAVUZ[u["slug"]])
 
+# Namaz Vakti 2.0 Yardim (hukum_1812b): YardimSayfasi.xaml.cs Kur() sirasi - yardim.json 'bolumler' (Turkce), Kaynakca (_sag_kaynakca: ilmihal
+# kaynaklari icerik.db temel_bilgiler, serhli satir haric; bloklar resw), Hesaplama notlari (NotGovde + ilce cumlesi konum.db'den, sayi koda
+# gomulmez), Surum (YardimSurumMetni, VERSION.txt). Uygulamaya ozgu canli satirlar (veri durumu, servis durumu) sitede yoktur. Eksik anahtar uretimi durdurur.
+KILAVUZ_NV = {"namaz-vakti": MS/"03_USUL365_NamazVakti"}
+NV_SERH = ("DOGRULANMADI", "DOĞRULANMADI", "TASLAK", "TEYIT EDILECEK", "TEYİT EDİLECEK", "DEGISTIRILECEK", "DEĞİŞTİRİLECEK",
+           "SILINECEK", "SİLİNECEK", "SECILECEK", "SEÇİLECEK")   # NamazVakti.Cekirdek Icerik.Serh ile ayni
+
+def nv_ro(yol):
+    return sqlite3.connect("file:" + str(yol).replace("\\", "/") + "?mode=ro", uri=True)
+
+def nv_ilmihal(kok):
+    c = nv_ro(kok/"veri"/"icerik.db"); out = []
+    for bas, ic, kay in c.execute("SELECT alt_baslik, icerik, kaynak FROM temel_bilgiler WHERE dil = 'tr' ORDER BY bolum, sira"):
+        bas, ic, kay = (bas or "").strip(), (ic or "").strip(), (kay or "").strip()
+        if not bas or not ic: continue
+        if any(s in (bas + " " + ic + " " + kay).replace("i", "İ").upper() for s in NV_SERH): continue
+        if kay and kay not in out: out.append(kay)
+    c.close(); return out
+
+def nv_ilce(T, kok):
+    c = nv_ro(kok/"veri"/"konum.db")
+    say = [n for _, n in c.execute("SELECT il.ad_tr, count(DISTINCT ilce.ad_tr) FROM ilce JOIN il ON il.id = ilce.il_id JOIN ulke u ON u.id = il.ulke_id "
+                                   "WHERE ilce.gosterilebilir = 1 AND u.iso2 = 'TR' GROUP BY il.ad_tr")]
+    c.close()
+    ilceli = sum(1 for n in say if n > 1)
+    return T["NotIlceTamam"].format(len(say), sum(say)) if ilceli == len(say) else T["NotIlceKismi"].format(len(say), ilceli, sum(say))
+
+def kilavuz_nv(u, kok):
+    v = surum(u["slug"], u.get("surum"))
+    T = yardim_metni(kok, "NamazVakti")
+    yj = json.loads((kok/"veri"/"yardim.json").read_text(encoding="utf-8"))
+    bol = [(b["baslik"], [p.strip() for p in b["metin"].split("\n\n") if p.strip()]) for b in yj["bolumler"]]
+    kay = [T["KaynakcaGiris"]]
+    ilm = nv_ilmihal(kok)
+    for a, sat in ([("Ilmihal", ilm)] if ilm else []) + [(a, T["Kaynak%sSatirlar" % a].split("|")) for a in ("Vakit", "Sehir", "Takvim", "Gunun", "Tarihte")]:
+        kay += ["<b>" + e(T["Kaynak%sBaslik" % a]) + "</b>", T["Kaynak%sAciklama" % a]] + ["•  " + s for s in sat]
+    kay += ["<b>" + e(T["KaynakcaDerleyen"]) + "</b>", T["KaynakcaSite"], T["KaynakcaTelif"]]
+    bol += [(T["YardimKaynakca"], kay), (T["YardimNotlar"], [(T["NotGovde"] + " " + nv_ilce(T, kok)).strip()]),
+            (T["YardimSurum"], T["YardimSurumMetni"].format(v).split("\n"))]
+    konu, gov = [], []
+    for i, (b, ps) in enumerate(bol):
+        bid = "k%d" % (i + 1)
+        konu.append('<a href="#%s">%s</a>' % (bid, e(b)))
+        gov.append('<section class="kb" id="%s"><h2>%s</h2>%s</section>' % (bid, e(b), "".join("<p>%s</p>" % (p if p.startswith("<b>") else e(p)) for p in ps)))
+    ozet = "%s kullanım kılavuzu: bölümler uygulamanın Yardım sayfasıyla aynı sırada, uygulamanın yardım metinlerinden." % u["ad"]
+    yaz("uygulamalar/%s/yardim.html" % u["slug"], BAS % ("Kullanım kılavuzu — " + e(u["ad"]), e(ozet[:150])) + KLSTIL +
+      '<div class="en"><div class="klv"><section class="hero"><div class="kucuk">%s &middot; v%s</div>'
+      '<h1>Kullanım kılavuzu</h1><p>Konular uygulamanın %s sayfasıyla aynı sıradadır.</p>'
+      '<div class="dbtnler"><a class="dbtn ikinci" href="%s">&#8592; Ürün sayfası</a></div></section>'
+      '<nav class="kkonu">%s</nav>%s<div class="uretim">Uygulamanın yardım metinlerinden üretildi &middot; Son üretim: %s</div>'
+      '</div></div>' % (e(u["ad"]), e(v), e(T["SayfaYardim/Content"]), u["sayfa"], "".join(konu), "".join(gov), Z) + SON)
+
+for u in U:
+    if u["slug"] in KILAVUZ_NV: kilavuz_nv(u, KILAVUZ_NV[u["slug"]])
+
 # --- URUN SAYFALARI ---
 for u in U:
     if not u["ozellikler"]: continue
     v = surum(u["slug"], u.get("surum"))
-    oz = "".join('<div class="oz"><b>%s</b><span>%s</span></div>' % (e(o["b"]), e(o["a"])) for o in u["ozellikler"])
+    oz = "".join('<div class="oz"><b>%s</b>%s</div>' % (e(o["b"]), ("<span>%s</span>" % e(o["a"])) if o.get("a") else "") for o in u["ozellikler"])
     _ac = {x["d"]: x["a"] for x in u.get("gorseller", [])}
     gor = "".join('<figure><img src="gorseller/%s" alt="%s"><figcaption>%s</figcaption></figure>'
                   % (g, e(u["ad"]), e(_ac.get(g, ""))) for g in [])

@@ -99,46 +99,70 @@
     },
     {
       "slug": "namaz-vakti",
-      "ad": "USUL365 Namaz Vakti",
+      "ad": "Namaz Vakti: Prayer Times & Qibla",
       "etiket": "VAKİT VE TAKVİM",
       "ikon": "namaz-vakti.png",
       "storeId": "9MWCJZHF6L2W",
       "fiyat": "250 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/namaz-vakti/",
-      "kisa": "Beş vakit namaz, imsak ve güneş doğuşu; Diyanet resmî takviminden okunan hicrî tarih, yaklaşan dinî günler, kıble açısı ve vakit hatırlatmaları.",
+      "kisa": "Namaz vakitleri, hicrî takvim, kandiller ve kıble yönü tek uygulamada. İnternet gerektirmez; reklam ve abonelik içermez.",
       "ozellikler": [
         {
-          "b": "Beş vakit namaz, imsak ve güneş",
-          "a": "Sonraki vakte kalan süre saniye saniye işler; yaklaşan vakit satırı kendiliğinden vurgulanır."
+          "b": "Beş vakit namaz, imsak ve güneş doğuşu",
+          "a": "Sonraki vakte canlı geri sayım"
         },
         {
           "b": "Çevrimdışı hesaplama",
-          "a": "Vakitler cihazınızda astronomik olarak hesaplanır; internet bağlantısı gerekmez."
+          "a": "İnternet bağlantısı gerekmez"
         },
         {
-          "b": "Diyanet temkin süreleriyle uyumlu",
-          "a": "Türkiye'de kullanılan hesaplama yöntemi ve resmî temkin süreleri uygulanır."
+          "b": "Türkiye'nin resmî yöntemi ve temkin süreleriyle uyumlu",
+          "a": "Altı uluslararası yöntem ve Hanefî ikindi seçeneği"
         },
         {
-          "b": "Resmî hicrî takvim",
-          "a": "Hicrî tarih ve dinî günler Diyanet'in yayımladığı resmî takvimden okunur, hesaplamaya bırakılmaz."
+          "b": "203 ülke",
+          "a": "Türkiye'nin 81 ili ilçeleriyle"
         },
         {
-          "b": "Kandil ve dinî gün uyarıları",
-          "a": "Yaklaşan kandiller, üç aylar, Ramazan ve bayramlar; kandil gecesinin bir önceki akşam başladığı açıkça belirtilir."
+          "b": "Enlem-boylam girerek dünyanın herhangi bir noktası",
+          "a": ""
         },
         {
-          "b": "Vakit hatırlatmaları",
-          "a": "Vakit girmeden önce hazırlık, vakit çıkmadan önce 'kaçırmayın' ikazı. Süreleri siz belirlersiniz."
+          "b": "Hicrî takvim, kandiller, üç aylar, Ramazan ve bayramlar",
+          "a": ""
         },
         {
-          "b": "Günün içeriği",
-          "a": "Her gün bir âyet ve bir hadis, kaynak künyeleriyle birlikte. Kaynağı kesinleşmemiş metin gösterilmez. Kandil günlerinde içerik o güne göre değişir ve üç gün önceden görünmeye başlar."
+          "b": "Haftalık, aylık ve yıllık vakit tabloları",
+          "a": "Panoya kopyalama ve CSV"
         },
         {
-          "b": "Kıble ve tablolar",
-          "a": "Kıble açısı, Kâbe mesafesi; haftalık, aylık ve yıllık vakit tabloları."
+          "b": "Kıble açısı, Kâbe mesafesi ve güneşin doğuş-batış yönleri",
+          "a": ""
+        },
+        {
+          "b": "Günün İçeriği",
+          "a": "Ayet (Arapça ve meal), hadis, ilmihal ve sureler"
+        },
+        {
+          "b": "Vakit bildirimi, vakit öncesi hatırlatma ve vakit çıkışı ikazı",
+          "a": ""
+        },
+        {
+          "b": "Sistem tepsisinde çalışma ve kalan süre ipucu",
+          "a": ""
+        },
+        {
+          "b": "Ctrl+M ile dar görünüm",
+          "a": ""
+        },
+        {
+          "b": "Türkçe ve İngilizce arayüz",
+          "a": "Açık ve koyu tema"
+        },
+        {
+          "b": "Reklamsız, aboneliksiz, kişisel veri toplamaz",
+          "a": ""
         }
       ],
       "gorseller": [
