@@ -106,30 +106,38 @@
       "fiyat": "250 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/namaz-vakti/",
-      "kisa": "Namaz vakitleri, hicrî takvim, kandiller ve kıble yönü tek uygulamada. İnternet gerektirmez; reklam ve abonelik içermez.",
+      "kisa": "Namaz vakitleri, ezan, hicrî takvim, kandiller ve kıble yönü tek uygulamada. Vakitler internetsiz hesaplanır; Windows hangi dildeyse uygulama o dilde açılır. Reklam ve abonelik yoktur.",
       "ozellikler": [
         {
-          "b": "Beş vakit namaz, imsak ve güneş doğuşu",
+          "b": "Beş vakit namaz, imsak ve güneş",
           "a": "Sonraki vakte canlı geri sayım"
         },
         {
-          "b": "Çevrimdışı hesaplama",
-          "a": "İnternet bağlantısı gerekmez"
+          "b": "9 dil: Windows'un dilinde açılır",
+          "a": "Arapça, Urduca ve Farsçada sağdan sola"
         },
         {
-          "b": "Türkiye'nin resmî yöntemi ve temkin süreleriyle uyumlu",
-          "a": "Altı uluslararası yöntem ve Hanefî ikindi seçeneği"
-        },
-        {
-          "b": "203 ülke",
-          "a": "Türkiye'nin 81 ili ilçeleriyle"
-        },
-        {
-          "b": "Enlem-boylam girerek dünyanın herhangi bir noktası",
+          "b": "Vakit hesabı internetsiz, cihazda",
           "a": ""
         },
         {
+          "b": "Türkiye'nin resmî yöntemi ve temkinleri",
+          "a": "Altı uluslararası yöntem ve Hanefî ikindi"
+        },
+        {
+          "b": "Her vakte ayrı ±30 dakika düzeltme",
+          "a": "Hicrî tarihe ±1 gün düzeltme"
+        },
+        {
+          "b": "203 ülke, Türkiye'nin 81 ili ilçeleriyle",
+          "a": "10 kayıtlı konum; enlem-boylamla her yer"
+        },
+        {
           "b": "Hicrî takvim, kandiller, üç aylar, Ramazan ve bayramlar",
+          "a": ""
+        },
+        {
+          "b": "Kerahat vakitleri ve işrak, teheccüd gibi nafile namaz vakitleri",
           "a": ""
         },
         {
@@ -137,28 +145,40 @@
           "a": "Panoya kopyalama ve CSV"
         },
         {
-          "b": "Kıble açısı, Kâbe mesafesi ve güneşin doğuş-batış yönleri",
+          "b": "Kıble açısı, Kâbe'ye uzaklık, güneşin doğuş-batış yönleri",
           "a": ""
         },
         {
-          "b": "Günün İçeriği",
-          "a": "Ayet (Arapça ve meal), hadis, ilmihal ve sureler"
-        },
-        {
-          "b": "Vakit bildirimi, vakit öncesi hatırlatma ve vakit çıkışı ikazı",
+          "b": "Vakit bildirimi ve isteğe bağlı ezan",
           "a": ""
         },
         {
-          "b": "Sistem tepsisinde çalışma ve kalan süre ipucu",
+          "b": "Cuma, mübarek geceler ve sahur hatırlatmaları",
           "a": ""
         },
         {
-          "b": "Ctrl+M ile dar görünüm",
+          "b": "Bildirim alanında çalışma ve masaüstü göstergesi",
           "a": ""
         },
         {
-          "b": "Türkçe ve İngilizce arayüz",
-          "a": "Açık ve koyu tema"
+          "b": "Günün İçeriği: her gün ayet ve hadis, ilmihal, sureler, Tarihte Bugün",
+          "a": "Sesli okuma; cuma hutbesi bağlantısı"
+        },
+        {
+          "b": "İsteğe bağlı: Kur'an-ı Kerim (Diyanet), Kâbe ve Medine canlı, hatim halkası",
+          "a": ""
+        },
+        {
+          "b": "İsteğe bağlı: çevredeki camiler ve helal yerler (OpenStreetMap)",
+          "a": ""
+        },
+        {
+          "b": "İsteğe bağlı: zikirmatik, tesbihat, kaza defteri, namaz ve oruç takibi",
+          "a": ""
+        },
+        {
+          "b": "İsteğe bağlı: cihaz üzerinde yapay zekâ",
+          "a": "Fetva vermez (Copilot+ PC)"
         },
         {
           "b": "Reklamsız, aboneliksiz, kişisel veri toplamaz",
