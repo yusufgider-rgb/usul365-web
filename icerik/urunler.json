@@ -213,61 +213,53 @@
       "fiyat": "250 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/hesappro/",
-      "kisa": "Standart, bilimsel ve programcı modları; kesir hesabı, KDV + ÖTV, kredi taksidi, faiz ve kâr marjı. Türkiye sayı biçimiyle çalışır. 30 gün ücretsiz denenebilir.",
+      "kisa": "İşinizi gören hesap makinesi: ülkeye göre KDV ve satış vergisi, esnaf ve yatırımcı araçları, not ortalaması, zekât, denklem ve problemlerde adım adım çözüm. İnternetsiz çalışır; 30 gün ücretsiz denenebilir.",
       "ozellikler": [
         {
-          "b": "Üç hesap modu",
-          "a": "Standart, bilimsel ve programcı modları tek pencerede."
+          "b": "Basit ya da Uzman",
+          "a": "Basit görünümde büyük tuşlar ve son işlemler şeridi; Uzman görünümde bütün kipler, düzenlenebilir kâğıt rulo ve üstte duran küçük pencere."
         },
         {
-          "b": "Kesir modu",
-          "a": "3/4 + 5/6 yazın, sonuç sadeleşmiş kesir olarak gelir: 19/12. Altında ondalık karşılığı ve tam sayılı hâli görünür."
+          "b": "Dört hesap kipi",
+          "a": "Standart, bilimsel, kesir ve programcı. Yüzde, Windows hesap makinesindeki gibi çalışır: 200 + %10 = 220."
         },
         {
-          "b": "Bilimsel işlemler",
-          "a": "Trigonometri, logaritma, üs, kök, pi ve e; kapanmamış parantez uyarıyla belirtilir."
+          "b": "Ülkeye göre vergi",
+          "a": "KDV ve satış vergisi o ülkenin kuralıyla: vergi dahil ve hariç tutar, Türkiye'de önce ÖTV sonra KDV. Dokuz ülke profili; her oran kaynağı ve doğrulama tarihiyle."
         },
         {
-          "b": "KDV ve ÖTV birlikte",
-          "a": "Matrah, ÖTV, KDV ve toplam vergi yükü tek hesapta. Oranı listeden seçin ya da kendiniz girin."
+          "b": "Esnaf araçları",
+          "a": "KDV tevkifatı, fatura satırları, hedef kârdan satış fiyatı, kâr marjı, başabaş noktası, kredi taksiti ve yatırım getirisi. Oranları siz girersiniz."
         },
         {
-          "b": "İş ve finans sekmesi",
-          "a": "Kredi taksidi, faiz, kâr marjı, başabaş noktası ve ROI hesapları."
+          "b": "Yatırımcı, Eğitim, Zekât",
+          "a": "Ortalama maliyet ve bileşik büyüme; ağırlıklı not ortalaması; nisabı sizin girdiğiniz gram altın fiyatıyla zekât hesabı."
         },
         {
-          "b": "Taban çevirme",
-          "a": "İkilik, sekizlik, onluk ve onaltılık sistemler arasında dönüşüm."
+          "b": "Adım adım çözüm",
+          "a": "Denklemi defterinize yazdığınız gibi yazın; Hesap Pro önce nasıl anladığını gösterir, sonra adım adım çözer. Öğrenme kipinde önce siz denersiniz."
         },
         {
-          "b": "Türkiye sayı biçimi",
-          "a": "Binlik ayracı yazarken kendiliğinden konur, ondalık virgülle çalışır."
+          "b": "Sekiz arayüz dili",
+          "a": "Türkçe, İngilizce, Rusça, Endonezce, Hintçe, Arapça, Farsça ve Urduca; Arapça, Farsça ve Urducada sayfa sağdan sola okunur."
         },
         {
-          "b": "Türkçe ve İngilizce",
-          "a": "Dil arayüzden anında değişir."
+          "b": "Hesap yok, reklam yok",
+          "a": "Uygulama ağa bağlanmaz; bilgisayarınızdan hiçbir şey çıkmaz. 30 gün ücretsiz deneme, sonra tek seferlik satın alma."
         }
       ],
       "gorseller": [
         {
-          "d": "01_standart.png",
-          "a": "Standart mod: dört işlem, binlik ayracı yazarken kendiliğinden konuyor, geçmiş paneli sağda."
+          "d": "01_basit.png",
+          "a": "Basit görünüm: büyük tuşlar, klavye hemen çalışır; binlik ayracı yazarken kendiliğinden konur."
         },
         {
-          "d": "02_vergi_kdv_otv.png",
-          "a": "Vergi sekmesi: matrah, ÖTV, KDV ve toplam vergi yükü tek hesapta; oranı listeden seçin ya da kendiniz girin."
+          "d": "02_vergi.png",
+          "a": "Vergi: Türkiye profilinde KDV dahil 1.000 TL'den matrah ve KDV; altta profil ve oranın doğrulama tarihi."
         },
         {
           "d": "03_kesir.png",
-          "a": "Kesir modu: 3/4 + 5/6 yazıldığında sonuç sadeleşmiş kesir olarak gelir, altında ondalık karşılığı ve tam sayılı hâli görünür."
-        },
-        {
-          "d": "04_bilimsel.png",
-          "a": "Bilimsel mod: trigonometri, logaritma, üs, kök, pi ve e; kapanmamış parantez uyarıyla belirtiliyor."
-        },
-        {
-          "d": "05_yardim_f1.png",
-          "a": "F1 yardım penceresi: her sekmenin ne yaptığı ve örnek kullanımlar uygulamanın içinde."
+          "a": "Kesir: 3/4 + 5/6 yazılır; sonuç sadeleşmiş kesir (19/12), tam sayılı hâli ve ondalık karşılığıyla gelir."
         }
       ]
     },
