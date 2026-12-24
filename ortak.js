@@ -10,7 +10,7 @@
       ["Sürücü ve Donanım", "/uygulamalar/guard/"],
       ["Namaz Vakti", "/uygulamalar/namaz-vakti/"],
       ["HesapPro",    "/#uygulamalar"],
-      ["Blok Düşür",  "/oyunlar/blok-dusur/"]
+      ["Nostalji Oyunlar", "/uygulamalar/blok-dusur/"]
     ]],
     ["Kurumsal", [
       ["Hakkımızda",         "/kurumsal.html"],

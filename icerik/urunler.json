@@ -265,31 +265,35 @@
     },
     {
       "slug": "blok-dusur",
-      "ad": "Blok Düşür",
-      "etiket": "OYUN",
-      "ikon": "blok.png",
+      "ad": "Nostalji Oyunlar",
+      "etiket": "12 OYUN",
+      "ikon": "nostalji.png",
       "storeId": "9n14sf0jmd4j",
       "fiyat": "100 TL",
       "tur": "oyun",
       "sayfa": "/uygulamalar/blok-dusur/",
       "oyunBag": "/oyunlar/blok-dusur/",
-      "kisa": "Klasik blok yerleştirme oyunu. On dilde arayüz, üç zorluk seviyesi ve kalıcı istatistikler. Windows sürümü Microsoft Store'da ve 30 gün ücretsiz denenebilir; tarayıcı sürümü tamamen ücretsiz.",
+      "kisa": "Tek uygulamada 12 klasik oyun: Soliter, Örümcek, Serbest Hücre, Kupa, Tavla, Dama, Reversi, Mahjong, Mayın Avı, Yılan, Blok Düşür ve Resim Eşleştirme. Reklam yok, internet gerekmez. Microsoft Store'da, 30 gün ücretsiz denenebilir. Önceki adı Blok Düşür; tarayıcı sürümü o adla ücretsiz oynanır.",
       "ozellikler": [
         {
+          "b": "Tek uygulamada 12 oyun",
+          "a": "Dört kart oyunu, dört tahta ve taş oyunu, dört hız ve dikkat oyunu."
+        },
+        {
           "b": "Üç zorluk seviyesi",
-          "a": "Kolay, Normal ve Usta; her seviyenin kendi liderlik tablosu var."
+          "a": "Her oyunda Kolay, Normal ve Zor."
         },
         {
-          "b": "Kalıcı istatistikler",
-          "a": "Skorlarınız ve rekorlarınız bilgisayarınızda saklanır, uygulama güncellense de korunur."
+          "b": "Kaldığın yerden devam",
+          "a": "Yarım bıraktığınız oyun ve rekorlarınız bilgisayarınızda saklanır."
         },
         {
-          "b": "On dilde arayüz",
-          "a": "Türkçe, İngilizce, Arapça, Japonca dahil on dil."
+          "b": "Reklam yok, internet gerekmez",
+          "a": "Üyelik ve abonelik yok; bir kez alınır."
         },
         {
-          "b": "Tarayıcı sürümü",
-          "a": "Kurulum yapmadan usul365.com üzerinden de oynanabilir."
+          "b": "43 dil",
+          "a": "Arayüz ve mağaza sayfası 43 dilde."
         }
       ],
       "gorseller": [
