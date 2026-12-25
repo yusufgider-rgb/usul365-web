@@ -213,11 +213,11 @@
       "fiyat": "250 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/hesappro/",
-      "kisa": "İşinizi gören hesap makinesi: ülkeye göre KDV ve satış vergisi, esnaf ve yatırımcı araçları, not ortalaması, zekât, denklem ve problemlerde adım adım çözüm. İnternetsiz çalışır; 30 gün ücretsiz denenebilir.",
+      "kisa": "Yalnız sonucu değil, çözümü de adım adım gösterir: kesir, yüzde, oran-orantı, denklem ve orantı problemleri. Ülkeye göre KDV, esnaf ve yatırımcı araçları, zekât da içinde. İnternetsiz çalışır; 30 gün ücretsiz denenebilir.",
       "ozellikler": [
         {
-          "b": "Basit ya da Uzman",
-          "a": "Basit görünümde büyük tuşlar ve son işlemler şeridi; Uzman görünümde bütün kipler, düzenlenebilir kâğıt rulo ve üstte duran küçük pencere."
+          "b": "Bütün hesaplar tek menüde",
+          "a": "Büyük tuşlar, bellek tuşları, düzenlenebilir kâğıt rulo ve üstte duran küçük pencere."
         },
         {
           "b": "Dört hesap kipi",
@@ -225,7 +225,7 @@
         },
         {
           "b": "Ülkeye göre vergi",
-          "a": "KDV ve satış vergisi o ülkenin kuralıyla: vergi dahil ve hariç tutar, Türkiye'de önce ÖTV sonra KDV. Dokuz ülke profili; her oran kaynağı ve doğrulama tarihiyle."
+          "a": "KDV ve satış vergisi o ülkenin kuralıyla: vergi dahil ve hariç tutar, Türkiye'de önce ÖTV sonra KDV. 61 ülke; doğrulanan oranlarda son doğrulama tarihi, doğrulanamayanlarda uyarı görünür. ABD, Kanada, Brezilya ve İran'da oranı siz girersiniz."
         },
         {
           "b": "Esnaf araçları",
@@ -237,11 +237,11 @@
         },
         {
           "b": "Adım adım çözüm",
-          "a": "Denklemi defterinize yazdığınız gibi yazın; Hesap Pro önce nasıl anladığını gösterir, sonra adım adım çözer. Öğrenme kipinde önce siz denersiniz."
+          "a": "Önce siz deneyin: takılınca ipucu isteyin, sıradaki adımı açın ya da tam çözümü görün. Orantı problemini cümleyle yazabilirsiniz; Hesap Pro önce ne anladığını gösterir, sonra çözer ve sağlamasını yapar."
         },
         {
-          "b": "Sekiz arayüz dili",
-          "a": "Türkçe, İngilizce, Rusça, Endonezce, Hintçe, Arapça, Farsça ve Urduca; Arapça, Farsça ve Urducada sayfa sağdan sola okunur."
+          "b": "46 dil",
+          "a": "Uygulama Windows'un dilini izler. Arapça, İbranice, Farsça ve Urducada sayfa sağdan sola dizilir, işlemler soldan sağa kalır."
         },
         {
           "b": "Hesap yok, reklam yok",
