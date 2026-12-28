@@ -43,7 +43,7 @@ usul365.com için geçerlidir.</p>
   <ul>
     <li>Guard Driver &amp; Hardware (önceki adı USUL365 Sürücü ve Donanım / USUL365 Guard) — sürücü, donanım, güvenlik durumu ve program güncellemeleri aracı</li>
     <li>USUL365 HesapPro — bilimsel ve finansal hesap makinesi</li>
-    <li>USUL365 Namaz Vakti — namaz vakitleri ve hicrî takvim</li>
+    <li>Namaz Takvimi (önceki adı USUL365 Namaz Vakti) — namaz vakitleri ve hicrî takvim</li>
     <li>Nostalji Oyunlar (önceki adı Blok Düşür / USUL365 Blok Düşür) — 12 klasik oyun</li>
     <li>usul365.com ve üzerindeki tarayıcı oyunları</li>
   </ul>
@@ -59,11 +59,18 @@ Kullanım analizi, izleme veya profilleme yazılımı içermezler.</p>
 oyun skorlarınız — yalnızca kendi bilgisayarınızda saklanır. Bu bilgiler bize veya üçüncü
 taraflara gönderilmez; uygulamayı kaldırdığınızda silinebilirler.</p>
 
-<h2>USUL365 Namaz Vakti ve konum</h2>
-<p>Namaz vakitleri, seçtiğiniz şehrin veya Ayarlar bölümünde elle girdiğiniz enlem-boylam
-değerinin kullanılmasıyla doğrudan cihazınızda hesaplanır. Uygulama Windows'un konum
-servisine erişmez; seçtiğiniz şehir bize gönderilmez. Haritayı açtığınızda OpenStreetMap'in gördükleri
-aşağıdaki İnternet bağlantısı bölümünde yazılıdır.</p>
+<h2>Namaz Takvimi ve konum</h2>
+<p>Namaz vakitleri, seçili şehrin ya da Ayarlar bölümünde elle girdiğiniz enlem ve boylamın kullanılmasıyla
+cihazınızda hesaplanır. Seçtiğiniz şehir bize gönderilmez.</p>
+<p>2.1 sürümünden itibaren uygulama, şehir seçilmemişse ve Windows'ta konum açıksa, şehrinizi bulmak için
+Windows'tan yaklaşık konumunuzu bir kez ister. Bu ilk aramada uygulama ayrıca izin sormaz; bulunan şehir ekranda
+gösterilir ve değiştirebilirsiniz. Ayarlar'daki "Konumumu bul" düğmesi ise Windows'un konum iznini ister; izin
+vermezseniz yine yalnız yaklaşık konum kullanılabilir. Önceki sürümler Windows'un konum hizmetini kullanmaz.</p>
+<p>Gelen konum, uygulamanın içindeki şehir listesiyle cihazınızda karşılaştırılır. Yalnız bulunan şehir ve saat
+dilimi cihazınızda kaydedilir; Windows'tan gelen konumun kendisi saklanmaz ve bize gönderilmez. Şehri elle
+seçebilir, konumu Windows Ayarları &gt; Gizlilik ve güvenlik &gt; Konum bölümünden tümüyle kapatabilirsiniz.
+Konumu Windows'un kendi hizmeti belirler; bu hizmet Microsoft'un gizlilik koşullarına tabidir. Haritayı
+açtığınızda OpenStreetMap'in gördükleri aşağıdaki İnternet bağlantısı bölümünde yazılıdır.</p>
 
 <h2>Guard Driver &amp; Hardware: cihazda okunan bilgiler</h2>
 <p>Guard; bilgisayarınızın parçalarını, sürücülerini, kurulu programlarını, güvenlik ayarlarını
@@ -84,9 +91,12 @@ bir bilgi gönderilmez; her web isteğinde olduğu gibi kaynak site IP adresiniz
 kimliğini görür. Okunan haberler yalnız cihazınızda saklanır.</p>
 
 <h2>İnternet bağlantısı</h2>
-<p>Uygulamalar temel işlevleri için internet gerektirmez. USUL365 Namaz Vakti'nde vakitler,
+<p>Uygulamalar temel işlevleri için internet gerektirmez. Namaz Takvimi'nde vakitler,
 takvim ve günün içeriği internetsiz çalışır. Uygulama yalnız şu durumlarda internete bağlanır:</p>
 <ul>
+  <li><strong>Cuma günleri</strong> (2.1 sürümünden itibaren) o günün takvim yaprağı açıkken haftanın hutbesinin başlığı ve
+  bağlantıları Diyanet İşleri Başkanlığı'nın sitesinden okunur; bu yalnız Türkçe, İngilizce ve Arapça arayüzde olur.
+  Başlık ve bağlantılar cihazınızda saklanır.</li>
   <li><strong>Kur'an-ı Kerim</strong> sayfasını açtığınızda Diyanet İşleri Başkanlığı'nın Kur'an sitesi gösterilir.</li>
   <li><strong>Kâbe ve Medine canlı</strong> sayfasını açtığınızda yayının adresi usul365.com'dan okunur, yayın YouTube'dan gelir.</li>
   <li><strong>Çevredeki camiler</strong> sayfasında "Haritada göster"e bastığınızda harita görüntüleri OpenStreetMap'ten indirilir.
@@ -125,7 +135,7 @@ Web: <a href="https://usul365.com">usul365.com</a></p>
 
 <h2 id="english">Privacy Policy (English)</h2>
 <p>This policy covers all Windows apps published under the USUL365 brand (Guard Driver &amp; Hardware,
-formerly USUL365 Driver &amp; Hardware / USUL365 Guard; USUL365 HesapPro; USUL365 Namaz Vakti;
+formerly USUL365 Driver &amp; Hardware / USUL365 Guard; USUL365 HesapPro; Namaz Takvimi, formerly USUL365 Namaz Vakti;
 Nostalgia Games, formerly USUL365 Blok Düşür) and usul365.com. If the Turkish and English texts differ, the Turkish text applies.</p>
 <p><strong>No personal data.</strong> Our apps do not collect, store or transmit personal data. They
 contain no usage analytics, tracking, profiling, ads or advertising IDs. No data is sold to third
@@ -144,9 +154,22 @@ feeds of the news sources listed in the app (Microsoft, hardware makers and tech
 press the button; no information about your PC is sent, and as with any web request the source site sees
 your IP address and a generic browser identifier. The news stays on your device. winget and Windows Update
 are Microsoft services subject to Microsoft's privacy terms.</p>
-<p>In USUL365 Namaz Vakti, prayer times, the calendar and the daily content work offline. The app does not
-access the Windows location service, and the city you choose is not sent to us. It goes online only in these cases:</p>
+<p><strong>Namaz Takvimi and location.</strong> Prayer times are calculated on your device from the selected city,
+or from the latitude and longitude you enter in Settings. The city you choose is not sent to us.</p>
+<p>Starting with version 2.1, if no city has been chosen and location is turned on in Windows, the app asks Windows
+once for your approximate location to find your city. The app does not ask for a separate permission for this first
+lookup; the city found is shown on screen and you can change it. The "Find my location" button in Settings does ask
+for the Windows location permission; if you decline, only the approximate location may still be used. Earlier versions
+do not use the Windows location service.</p>
+<p>The location is compared on your device with the city list built into the app. Only the city found and its time zone
+are saved on your device; the location received from Windows is not stored and is not sent to us. You can choose the
+city by hand, or turn location off completely in Windows Settings &gt; Privacy &amp; security &gt; Location. The location is
+determined by Windows' own service, which is subject to Microsoft's privacy terms.</p>
+<p>In Namaz Takvimi, prayer times, the calendar and the daily content work offline. It goes online only in these cases:</p>
 <ul>
+  <li><strong>On Fridays</strong> (starting with version 2.1), while that day's calendar page is open, the title and links of the
+  weekly sermon are read from the website of Türkiye's Presidency of Religious Affairs; this happens only when the app is in
+  Turkish, English or Arabic. The title and links are stored on your device.</li>
   <li>When you open the <strong>Holy Quran</strong> page, the Quran website of Türkiye's Presidency of Religious Affairs is shown.</li>
   <li>When you open <strong>Kaaba and Madinah live</strong>, the address of the broadcast is read from usul365.com and the video comes from YouTube.</li>
   <li>When you press "Show on map" on the <strong>Nearby mosques</strong> page, map images are downloaded from OpenStreetMap.
