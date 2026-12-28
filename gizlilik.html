@@ -33,7 +33,7 @@ footer a{text-decoration:none}
 <div class="sarmal">
 
 <h1>Gizlilik Politikası</h1>
-<p class="tarih">USUL365 — son güncelleme: 24 Aralık 2026 · <a href="#english">English</a></p>
+<p class="tarih">USUL365 — son güncelleme: 28 Aralık 2026 · <a href="#english">English</a></p>
 
 <p>Bu politika, USUL365 markası altında yayımlanan tüm Windows uygulamaları ve
 usul365.com için geçerlidir.</p>
@@ -62,7 +62,8 @@ taraflara gönderilmez; uygulamayı kaldırdığınızda silinebilirler.</p>
 <h2>USUL365 Namaz Vakti ve konum</h2>
 <p>Namaz vakitleri, seçtiğiniz şehrin veya Ayarlar bölümünde elle girdiğiniz enlem-boylam
 değerinin kullanılmasıyla doğrudan cihazınızda hesaplanır. Uygulama Windows'un konum
-servisine erişmez; konum bilginiz hiçbir sunucuya iletilmez ve kimseyle paylaşılmaz.</p>
+servisine erişmez; seçtiğiniz şehir bize gönderilmez. Haritayı açtığınızda OpenStreetMap'in gördükleri
+aşağıdaki İnternet bağlantısı bölümünde yazılıdır.</p>
 
 <h2>Guard Driver &amp; Hardware: cihazda okunan bilgiler</h2>
 <p>Guard; bilgisayarınızın parçalarını, sürücülerini, kurulu programlarını, güvenlik ayarlarını
@@ -83,9 +84,17 @@ bir bilgi gönderilmez; her web isteğinde olduğu gibi kaynak site IP adresiniz
 kimliğini görür. Okunan haberler yalnız cihazınızda saklanır.</p>
 
 <h2>İnternet bağlantısı</h2>
-<p>Uygulamalar temel işlevleri için internet gerektirmez. USUL365 Namaz Vakti yalnızca takvim
-verisini yenilemek amacıyla usul365.com adresinden dijital imzalı bir veri dosyası indirir.
-Bu istek sırasında size ait hiçbir bilgi gönderilmez; dosya indirilir ve imzası doğrulanır.</p>
+<p>Uygulamalar temel işlevleri için internet gerektirmez. USUL365 Namaz Vakti'nde vakitler,
+takvim ve günün içeriği internetsiz çalışır. Uygulama yalnız şu durumlarda internete bağlanır:</p>
+<ul>
+  <li><strong>Kur'an-ı Kerim</strong> sayfasını açtığınızda Diyanet İşleri Başkanlığı'nın Kur'an sitesi gösterilir.</li>
+  <li><strong>Kâbe ve Medine canlı</strong> sayfasını açtığınızda yayının adresi usul365.com'dan okunur, yayın YouTube'dan gelir.</li>
+  <li><strong>Çevredeki camiler</strong> sayfasında "Haritada göster"e bastığınızda harita görüntüleri OpenStreetMap'ten indirilir.
+  Bu yüzden OpenStreetMap, seçili şehrinizin ya da elle girdiğiniz yerin çevresinin istendiğini görür.</li>
+  <li>Dışarıya açılan bir <strong>bağlantıya</strong> bastığınızda ilgili site tarayıcınızda açılır.</li>
+</ul>
+<p>Her web isteğinde olduğu gibi bu siteler IP adresinizi görür ve kendi gizlilik koşullarını uygular.
+Adınız ya da kayıtlarınız gönderilmez.</p>
 <p>Guard Driver &amp; Hardware internete yalnız üç bölümde bağlanır: Program Güncellemeleri (winget),
 Sürücü Güncellemeleri (Windows Update) ve Radar (siz düğmeye bastığınızda); ayrıntısı yukarıdaki Guard
 bölümündedir. Diğer bölümler internet kullanmaz.</p>
@@ -97,7 +106,8 @@ belirleyecek bir bilgi kaydetmez. Sitede reklam ve reklam çerezi bulunmaz.</p>
 
 <h2>Reklam ve üçüncü taraflar</h2>
 <p>Uygulamalarımızda reklam, reklam kimliği veya üçüncü taraf izleme bileşeni yoktur.
-Hiçbir veri üçüncü taraflarla paylaşılmaz veya satılmaz.</p>
+Hiçbir veri üçüncü taraflara satılmaz. İnternet isteyen sayfalarda ilgili sitenin gördükleri yukarıdaki
+İnternet bağlantısı bölümünde yazılıdır.</p>
 
 <h2>Çocuklar</h2>
 <p>Ürünlerimiz her yaş için uygundur ve çocuklar dahil hiç kimseden kişisel bilgi toplamaz.</p>
@@ -118,8 +128,9 @@ Web: <a href="https://usul365.com">usul365.com</a></p>
 formerly USUL365 Driver &amp; Hardware / USUL365 Guard; USUL365 HesapPro; USUL365 Namaz Vakti;
 Nostalgia Games, formerly USUL365 Blok Düşür) and usul365.com. If the Turkish and English texts differ, the Turkish text applies.</p>
 <p><strong>No personal data.</strong> Our apps do not collect, store or transmit personal data. They
-contain no usage analytics, tracking, profiling, ads or advertising IDs. No data is shared with or sold to
-third parties. Your settings stay on your own device.</p>
+contain no usage analytics, tracking, profiling, ads or advertising IDs. No data is sold to third
+parties. What the sites see on pages that use the internet is described in the Internet section below.
+Your settings stay on your own device.</p>
 <p><strong>Guard Driver &amp; Hardware.</strong> Guard reads your PC's components, drivers, installed
 programs, security settings (virus protection, firewall, Remote Desktop, User Account Control, camera /
 microphone / location permissions) and Windows reliability records on your device; it does not change
@@ -132,8 +143,18 @@ the drivers offered for your devices; Guard does not download or install drivers
 feeds of the news sources listed in the app (Microsoft, hardware makers and technology sites) only when you
 press the button; no information about your PC is sent, and as with any web request the source site sees
 your IP address and a generic browser identifier. The news stays on your device. winget and Windows Update
-are Microsoft services subject to Microsoft's privacy terms. USUL365 Namaz Vakti downloads only a
-digitally signed calendar data file from usul365.com.</p>
+are Microsoft services subject to Microsoft's privacy terms.</p>
+<p>In USUL365 Namaz Vakti, prayer times, the calendar and the daily content work offline. The app does not
+access the Windows location service, and the city you choose is not sent to us. It goes online only in these cases:</p>
+<ul>
+  <li>When you open the <strong>Holy Quran</strong> page, the Quran website of Türkiye's Presidency of Religious Affairs is shown.</li>
+  <li>When you open <strong>Kaaba and Madinah live</strong>, the address of the broadcast is read from usul365.com and the video comes from YouTube.</li>
+  <li>When you press "Show on map" on the <strong>Nearby mosques</strong> page, map images are downloaded from OpenStreetMap.
+  OpenStreetMap can therefore see that the area around your selected city, or the place you entered by hand, was requested.</li>
+  <li>When you press a <strong>link</strong> that leads outside the app, the site opens in your browser.</li>
+</ul>
+<p>As with any web request, these sites see your IP address and apply their own privacy terms.
+Your name or your records are not sent.</p>
 <p><strong>Website.</strong> usul365.com keeps only total visit and link-click counts through a third-party
 counter that stores nothing that identifies you. No ads or advertising cookies.</p>
 <p><strong>Children and purchases.</strong> Our products are suitable for all ages and collect no personal
