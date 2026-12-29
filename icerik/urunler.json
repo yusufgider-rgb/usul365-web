@@ -99,26 +99,38 @@
     },
     {
       "slug": "namaz-vakti",
-      "ad": "Namaz Vakti: Prayer Times & Qibla",
+      "ad": "Namaz Takvimi: Ezan, Vakitler ve Kıble",
       "etiket": "VAKİT VE TAKVİM",
       "ikon": "namaz-vakti.png",
       "storeId": "9MWCJZHF6L2W",
       "fiyat": "250 TL",
       "tur": "uygulama",
       "sayfa": "/uygulamalar/namaz-vakti/",
-      "kisa": "Namaz vakitleri, ezan, hicrî takvim, kandiller ve kıble yönü tek uygulamada. Vakitler internetsiz hesaplanır; Windows hangi dildeyse uygulama o dilde açılır. Reklam ve abonelik yoktur.",
+      "kisa": "Duvar takviminin yaprağı bilgisayarınızda: namaz vakitleri, kalan süre, hicrî tarih, günün ayeti, ezan ve kıble. Vakitler internetsiz hesaplanır. 45 dilde; reklam ve abonelik yoktur.",
       "ozellikler": [
+        {
+          "b": "Takvim yaprağı",
+          "a": "Ön yüzde tarih, kalan süre ve vakitler; arka sayfada günün ayeti ve özel günler"
+        },
         {
           "b": "Beş vakit namaz, imsak ve güneş",
           "a": "Sonraki vakte canlı geri sayım"
         },
         {
-          "b": "9 dil: Windows'un dilinde açılır",
-          "a": "Arapça, Urduca ve Farsçada sağdan sola"
-        },
-        {
           "b": "Vakit hesabı internetsiz, cihazda",
           "a": ""
+        },
+        {
+          "b": "Miladi, hicrî ve rumî tarih",
+          "a": "Ayın evresi, doğuşu ve batışı; kıble saati"
+        },
+        {
+          "b": "Cuma, kandil ve bayramlar için ayetli kutlama resmi",
+          "a": ""
+        },
+        {
+          "b": "45 dil: Windows'un dilinde açılır",
+          "a": "Arapça, Farsça, Urduca ve İbranicede sağdan sola"
         },
         {
           "b": "Türkiye'nin resmî yöntemi ve temkinleri",
@@ -133,8 +145,8 @@
           "a": "10 kayıtlı konum; enlem-boylamla her yer"
         },
         {
-          "b": "Hicrî takvim, kandiller, üç aylar, Ramazan ve bayramlar",
-          "a": ""
+          "b": "Kandiller, üç aylar, Ramazan ve bayramlar",
+          "a": "İftara ve imsaka kalan süre"
         },
         {
           "b": "Kerahat vakitleri ve işrak, teheccüd gibi nafile namaz vakitleri",
@@ -149,32 +161,24 @@
           "a": ""
         },
         {
-          "b": "Vakit bildirimi ve isteğe bağlı ezan",
-          "a": ""
+          "b": "Vakit bildirimi, isteğe bağlı ezan",
+          "a": "Cuma, mübarek geceler ve sahur hatırlatmaları"
         },
         {
-          "b": "Cuma, mübarek geceler ve sahur hatırlatmaları",
-          "a": ""
+          "b": "Kur'an-ı Kerim (Diyanet), Kâbe ve Medine canlı",
+          "a": "İnternet gerekir"
         },
         {
-          "b": "Bildirim alanında çalışma ve masaüstü göstergesi",
-          "a": ""
+          "b": "Zikir ve Dua, Namaz Takibi",
+          "a": "Zikirmatik, tesbihat, kaza defteri, namaz ve oruç takibi"
         },
         {
-          "b": "Günün İçeriği: her gün ayet ve hadis, ilmihal, sureler, Tarihte Bugün",
-          "a": "Sesli okuma; cuma hutbesi bağlantısı"
+          "b": "Günün İçeriği: ayet ve hadis, ilmihal, sureler, Tarihte Bugün",
+          "a": "Sesli okuma"
         },
         {
-          "b": "İsteğe bağlı: Kur'an-ı Kerim (Diyanet), Kâbe ve Medine canlı, hatim halkası",
-          "a": ""
-        },
-        {
-          "b": "İsteğe bağlı: çevredeki camiler ve helal yerler (OpenStreetMap)",
-          "a": ""
-        },
-        {
-          "b": "İsteğe bağlı: zikirmatik, tesbihat, kaza defteri, namaz ve oruç takibi",
-          "a": ""
+          "b": "İsteğe bağlı: hatim halkası, çevredeki camiler ve helal yerler",
+          "a": "Harita verisi: OpenStreetMap"
         },
         {
           "b": "İsteğe bağlı: cihaz üzerinde yapay zekâ",

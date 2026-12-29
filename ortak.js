@@ -8,7 +8,7 @@
   var ALT = [
     ["Ürünler", [
       ["Sürücü ve Donanım", "/uygulamalar/guard/"],
-      ["Namaz Vakti", "/uygulamalar/namaz-vakti/"],
+      ["Namaz Takvimi", "/uygulamalar/namaz-vakti/"],
       ["HesapPro",    "/#uygulamalar"],
       ["Nostalji Oyunlar", "/uygulamalar/blok-dusur/"]
     ]],
